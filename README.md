@@ -2,7 +2,7 @@
 
 A local-first policy comparison and impact-review workspace. Built with Python, FastAPI, HTML, CSS and vanilla JavaScript. No account or frontend build step is required.
 
-Check out releases page and install the latest version/release...
+[Check out releases page and install the latest version/release...](https://github.com/BharathEati/PolicyLens/releases/tag/v1.0.0)
 
 ## Run on Windows
 1. Install Python 3.10 or newer.
