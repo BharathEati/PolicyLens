@@ -2,6 +2,8 @@
 
 A local-first policy comparison and impact-review workspace. Built with Python, FastAPI, HTML, CSS and vanilla JavaScript. No account or frontend build step is required.
 
+Check out releases page and install the latest version/release...
+
 ## Run on Windows
 1. Install Python 3.10 or newer.
 2. Double-click `install.bat` once.
